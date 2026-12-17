@@ -2,9 +2,11 @@
 
 ![OSCodeBR — Building intelligent solutions](./assets/banner.svg)
 
-### Rodrigo Oliveira Silva
+# Rodrigo Oliveira Silva | OSCodeBR
 
-**Software Development · Applied AI Engineering · Data & Automation**
+**Applied AI Engineering · Software Development · Digital Product Development**
+
+*Engineering intelligent solutions for real-world challenges.*
 
 [Português](#português) · [English](#english) · [Repositories](https://github.com/OSCodeBR?tab=repositories)
 
@@ -14,55 +16,101 @@
 
 ## Português
 
-Sou administrador com experiência em orçamento público e pós-graduando em Engenharia de IA Aplicada. Desenvolvo projetos que conectam conhecimento de negócio, engenharia de software, análise de dados e automação para resolver problemas reais.
+Administrador e pós-graduando em Engenharia de IA Aplicada, com experiência profissional em gestão pública, planejamento e orçamento governamental.
+
+Minha atuação está direcionada à concepção e ao desenvolvimento de produtos digitais e sistemas que integram conhecimento de negócio, engenharia de software, inteligência artificial, engenharia de dados e automação para solucionar problemas reais.
+
+### Projetos estratégicos | Flagship Projects
+
+| Projeto | Segmento | Proposta |
+| --- | --- | --- |
+| **RBO – SESAP/RN** | GovTech | Ferramenta de gestão orçamentária pública e inteligência gerencial. |
+| **Escalaê** | SportsTech | Plataforma independente de fantasy football e inteligência de dados esportivos. |
+| **SIGEP-Enf** | HealthTech | Sistema especializado em gestão de escalas, atribuições e apuração de plantões de enfermagem. |
+
+Projetos de desenvolvimento privado ou homologação. As descrições apresentam seus objetivos, não uma declaração de funcionalidades concluídas. Código e informações internas permanecem restritos.
+
+### Desenvolvimento e capacitação | Developer Enablement
+
+**[GitHub Star Lab](https://github.com/OSCodeBR/github-star-lab)** — DevTools & EdTech
+
+*Learn. Build. Share. Evolve.*
+
+Iniciativa em desenvolvimento para construir uma metodologia prática, progressiva e replicável de aprendizagem em Git, GitHub, engenharia de software e colaboração Open Source, com potencial de apoiar outros desenvolvedores.
+
+### Estudos e pesquisa | Academic Studies & Research
+
+Repositórios de referência e estudo vinculados à formação acadêmica, sem reivindicação de autoria sobre os projetos originais.
+
+| Repositório | Área de estudo |
+| --- | --- |
+| [Invest Starter](https://github.com/OSCodeBR/invest-starter) | Machine Learning e sistemas de recomendação financeira. |
+| [Engenharia de Software com IA Aplicada](https://github.com/OSCodeBR/engenharia-de-software-com-ia-aplicada) | Fundamentos e aplicações de inteligência artificial. |
+| [Awesome UniPDS Projects](https://github.com/OSCodeBR/awesome-unipds-projects) | Referências acadêmicas e comunidade Open Source. |
 
 ### Áreas de atuação e estudo
 
-- **Engenharia de IA Aplicada:** integração de modelos, agentes e avaliação de soluções.
-- **Desenvolvimento de sistemas:** arquitetura web, APIs, segurança e experiência do usuário.
-- **Inteligência de dados:** indicadores, análise estatística e apoio à decisão.
-- **Automação:** integração de serviços, fluxos de trabalho e processamento de dados.
-
-### Projetos públicos selecionados
-
-| Projeto | Proposta |
-| --- | --- |
-| [Cartola Analytics](https://github.com/OSCodeBR/cartola-analytics) | Análise esportiva e apoio à decisão em fantasy football. |
-| [Engenharia de Software com IA Aplicada](https://github.com/OSCodeBR/engenharia-de-software-com-ia-aplicada) | Estudos e projetos de engenharia de software com IA. |
-| [Invest Starter](https://github.com/OSCodeBR/invest-starter) | Experimentação em tecnologia financeira. |
-| [Awesome UniPDS Projects](https://github.com/OSCodeBR/awesome-unipds-projects) | Projetos e recursos de aprendizagem. |
+- Engenharia de IA Aplicada: modelos, LLMs, agentes, MCP e sistemas de recomendação.
+- Desenvolvimento de sistemas: arquitetura, APIs, segurança e experiência do usuário.
+- Desenvolvimento de produtos digitais: requisitos, design system, roadmap e governança.
+- Engenharia de dados, inteligência de negócio e automação de processos.
 
 ### Princípios de desenvolvimento
 
-Segurança desde a concepção · Documentação clara · Validação de dados · Arquitetura sustentável · Melhoria contínua
+Segurança desde a concepção · Privacidade · Arquitetura escalável · IA responsável · Documentação técnica · Melhoria contínua
 
 ---
 
 ## English
 
-I'm a public budgeting professional pursuing postgraduate studies in Applied AI Engineering. I build projects that connect business knowledge, software engineering, data analytics and automation to address real-world challenges.
+Business administration professional pursuing postgraduate studies in Applied AI Engineering, with professional experience in public administration, government planning and public budgeting.
+
+My focus is on designing and developing digital products and systems that combine business expertise, software engineering, artificial intelligence, data engineering and automation to address real-world challenges.
+
+### Flagship Projects
+
+| Project | Sector | Purpose |
+| --- | --- | --- |
+| **RBO – SESAP/RN** | GovTech | Public budget management and business intelligence tool. |
+| **Escalaê** | SportsTech | Independent fantasy football and sports data intelligence platform. |
+| **SIGEP-Enf** | HealthTech | Specialized nursing workforce scheduling, assignment and shift reporting system. |
+
+These projects are under private development or validation. Descriptions reflect project objectives rather than claims of completed features. Source code and internal information remain restricted.
+
+### Developer Enablement
+
+**[GitHub Star Lab](https://github.com/OSCodeBR/github-star-lab)** — DevTools & EdTech
+
+*Learn. Build. Share. Evolve.*
+
+An evolving initiative to build a practical, progressive and replicable learning methodology for Git, GitHub, software engineering and open-source collaboration, with the potential to support other developers.
+
+### Academic Studies & Research
+
+Study and reference repositories associated with my academic training, without claims of authorship over the original projects.
+
+| Repository | Study focus |
+| --- | --- |
+| [Invest Starter](https://github.com/OSCodeBR/invest-starter) | Machine learning and financial recommendation systems. |
+| [Software Engineering with Applied AI](https://github.com/OSCodeBR/engenharia-de-software-com-ia-aplicada) | AI foundations and applications. |
+| [Awesome UniPDS Projects](https://github.com/OSCodeBR/awesome-unipds-projects) | Academic resources and open-source community. |
 
 ### Focus areas
 
-- Applied AI engineering and intelligent systems
-- Web development, APIs and secure architecture
-- Data analytics and decision support
-- Workflow automation and service integration
+- Applied AI engineering: models, LLMs, agents, MCP and recommendation systems.
+- Software development: architecture, APIs, security and user experience.
+- Digital product development: requirements, design systems, roadmaps and governance.
+- Data engineering, business intelligence and workflow automation.
 
-### Selected public projects
+### Engineering principles
 
-| Project | Focus |
-| --- | --- |
-| [Cartola Analytics](https://github.com/OSCodeBR/cartola-analytics) | Sports analytics and fantasy football decision support. |
-| [Software Engineering with Applied AI](https://github.com/OSCodeBR/engenharia-de-software-com-ia-aplicada) | Applied AI and software engineering studies and projects. |
-| [Invest Starter](https://github.com/OSCodeBR/invest-starter) | Financial technology experimentation. |
-| [Awesome UniPDS Projects](https://github.com/OSCodeBR/awesome-unipds-projects) | Learning projects and resources. |
+Security by Design · Privacy by Design · Scalable Architecture · Responsible AI · Technical Documentation · Continuous Improvement
 
 ---
 
 <div align="center">
 
-**OSCodeBR — From ideas to intelligent solutions.**
+**OSCodeBR — Engineering intelligent solutions for real-world challenges.**
 
 [Explore my repositories](https://github.com/OSCodeBR?tab=repositories)
 
