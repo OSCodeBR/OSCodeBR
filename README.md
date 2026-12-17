@@ -24,15 +24,15 @@ Minha atuação está direcionada à concepção e ao desenvolvimento de produto
 
 | Projeto | Segmento | Proposta |
 | --- | --- | --- |
-| **RBO – SESAP/RN** | GovTech | Ferramenta de gestão orçamentária pública e inteligência gerencial. |
-| **Escalaê** | SportsTech | Plataforma independente de fantasy football e inteligência de dados esportivos. |
-| **SIGEP-Enf** | HealthTech | Sistema especializado em gestão de escalas, atribuições e apuração de plantões de enfermagem. |
+| **[RBO – SESAP/RN](./case-studies/rbo-sesap-rn/README.md)** | GovTech | Ferramenta de gestão orçamentária pública e inteligência gerencial. |
+| **[Escalaê](./case-studies/escalae/README.md)** | SportsTech | Plataforma independente de fantasy football e inteligência de dados esportivos. |
+| **[SIGEP-Enf](./case-studies/sigep-enf/README.md)** | HealthTech | Sistema especializado em gestão de escalas, atribuições e apuração de plantões de enfermagem. |
 
 Projetos de desenvolvimento privado ou homologação. As descrições apresentam seus objetivos, não uma declaração de funcionalidades concluídas. Código e informações internas permanecem restritos.
 
 ### Desenvolvimento e capacitação | Developer Enablement
 
-**[GitHub Star Lab](https://github.com/OSCodeBR/github-star-lab)** — DevTools & EdTech
+**[GitHub Star Lab](./case-studies/github-star-lab/README.md)** — DevTools & EdTech
 
 *Learn. Build. Share. Evolve.*
 
@@ -71,15 +71,15 @@ My focus is on designing and developing digital products and systems that combin
 
 | Project | Sector | Purpose |
 | --- | --- | --- |
-| **RBO – SESAP/RN** | GovTech | Public budget management and business intelligence tool. |
-| **Escalaê** | SportsTech | Independent fantasy football and sports data intelligence platform. |
-| **SIGEP-Enf** | HealthTech | Specialized nursing workforce scheduling, assignment and shift reporting system. |
+| **[RBO – SESAP/RN](./case-studies/rbo-sesap-rn/README.md)** | GovTech | Public budget management and business intelligence tool. |
+| **[Escalaê](./case-studies/escalae/README.md)** | SportsTech | Independent fantasy football and sports data intelligence platform. |
+| **[SIGEP-Enf](./case-studies/sigep-enf/README.md)** | HealthTech | Specialized nursing workforce scheduling, assignment and shift reporting system. |
 
 These projects are under private development or validation. Descriptions reflect project objectives rather than claims of completed features. Source code and internal information remain restricted.
 
 ### Developer Enablement
 
-**[GitHub Star Lab](https://github.com/OSCodeBR/github-star-lab)** — DevTools & EdTech
+**[GitHub Star Lab](./case-studies/github-star-lab/README.md)** — DevTools & EdTech
 
 *Learn. Build. Share. Evolve.*
 
