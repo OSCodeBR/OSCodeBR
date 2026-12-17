@@ -25,7 +25,7 @@ Minha atuação está direcionada à concepção e ao desenvolvimento de produto
 | Projeto | Segmento | Proposta |
 | --- | --- | --- |
 | **[RBO – SESAP/RN](./case-studies/rbo-sesap-rn/README.md)** | GovTech | Ferramenta de gestão orçamentária pública e inteligência gerencial. |
-| **[Escalaê](./case-studies/escalae/README.md)** | SportsTech | Plataforma independente de fantasy football e inteligência de dados esportivos. |
+| **[Escalaê](./case-studies/escalae/README.md)** | SportsTech | Plataforma independente de fantasy football. Foundation v0.3.0 homologada em escopo restrito e integrada; Engenharia de Dados v0.4 iniciada. |
 | **[SIGEP-Enf](./case-studies/sigep-enf/README.md)** | HealthTech | Sistema especializado em gestão de escalas, atribuições e apuração de plantões de enfermagem. |
 
 Projetos de desenvolvimento privado ou homologação. As descrições apresentam seus objetivos, não uma declaração de funcionalidades concluídas. Código e informações internas permanecem restritos.
@@ -72,7 +72,7 @@ My focus is on designing and developing digital products and systems that combin
 | Project | Sector | Purpose |
 | --- | --- | --- |
 | **[RBO – SESAP/RN](./case-studies/rbo-sesap-rn/README.md)** | GovTech | Public budget management and business intelligence tool. |
-| **[Escalaê](./case-studies/escalae/README.md)** | SportsTech | Independent fantasy football and sports data intelligence platform. |
+| **[Escalaê](./case-studies/escalae/README.md)** | SportsTech | Independent fantasy football platform. Foundation v0.3.0 approved within a restricted scope and integrated; Data Engineering v0.4 initiated. |
 | **[SIGEP-Enf](./case-studies/sigep-enf/README.md)** | HealthTech | Specialized nursing workforce scheduling, assignment and shift reporting system. |
 
 These projects are under private development or validation. Descriptions reflect project objectives rather than claims of completed features. Source code and internal information remain restricted.
